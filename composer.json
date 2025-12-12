@@ -1,6 +1,6 @@
 {
     "name": "azima/tamara",
-    "description": "package to integrate tamara with your php laravel project",
+    "description": "The package acts as a Laravel integration for the Tamara API, allowing developers to easily create sessions, handle payments, and manage webhooks in their applications.",
     "type": "library",
     "license": "MIT",
     "authors": [
